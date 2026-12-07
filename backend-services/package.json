@@ -17,13 +17,13 @@
   },
   "dependencies": {
     "fastify": "5.12.8",
-    "jose": "6.2.18",
+    "jose": "6.2.19",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2"
   }
